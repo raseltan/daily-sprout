@@ -1,6 +1,6 @@
 const prefix = 'sprout:' + self.registration.scope + ':'
-const version = prefix + '823905d03f0dceca'
-const assets = ["app.svg","assets/index-BcTlbpZY.css","assets/index-woSN_snb.js","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","meadow.svg"].map(file => new URL(file, self.registration.scope).href)
+const version = prefix + '1e710bdba0e0adb5'
+const assets = ["app.svg","assets/index-3QscC03l.js","assets/index-BcTlbpZY.css","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","meadow.svg"].map(file => new URL(file, self.registration.scope).href)
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(version).then(c => c.addAll(assets.map(url => new Request(url,{cache:'reload'})))))
 })
